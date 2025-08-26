@@ -1,0 +1,119 @@
+0
+38
++itf+/tools/synopsys/vcs/W-2024.09/linux64/lib/vcsdp_lite.tab
++vcsd1
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/tools/synopsys/vcs/W-2024.09/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /tools/synopsys/vcs/W-2024.09/linux64/lib/libvirsim.so /tools/synopsys/vcs/W-2024.09/linux64/lib/liberrorinf.so /tools/synopsys/vcs/W-2024.09/linux64/lib/libsnpsmalloc.so /tools/synopsys/vcs/W-2024.09/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/tools/synopsys/vcs/W-2024.09/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/tools/synopsys/verdi/W-2024.09//share/PLI/VCS/LINUX64/pli.a -ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/tools/synopsys/vcs/W-2024.09/include
+-Mxllcflags=
+-P
+-Xufe=2steps
+-Xufe=2steps
+-Xufe=2steps
+-Xufe=2steps
+-debug_access+all
+-fsdb
+-full64
+-gen_obj
+-kdb
+-kdb=common_elab
+-kdb=common_elab
+-kdb=common_elab
+-picarchive
+-sverilog
+/tools/synopsys/vcs/W-2024.09/linux64/bin/vcs1
+/tools/synopsys/verdi/W-2024.09//share/PLI/VCS/LINUX64/verdi.tab
+count_12bits.sv
+65
+which_declare=declare -f
+vcs=/tools/synopsys/vcs/W-2024.09/linux64/bin/vcs
+XDG_MENU_PREFIX=xfce-
+XDG_DATA_DIRS=/home1/inq05/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+XDG_CURRENT_DESKTOP=XFCE
+XDG_CONFIG_DIRS=/etc/xdg
+Verdi=/tools/synopsys/verdi/W-2024.09/bin/verdi
+VTE_VERSION=6402
+VNCDESKTOP=INSEMIBLRITPLSIM01:25 (inq05)
+VMR_MODE_FLAG=64
+VERDI_HOME=/tools/synopsys/verdi/W-2024.09/
+VENDOR=unknown
+VC_STATIC_HOME=/tools/synopsys/vcs/W-2024.09/vcfca
+VCS_PYTHON3=/tools/synopsys/vcs/W-2024.09//linux64/bin/Python3/bin/python3
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/tools/synopsys/vcs/W-2024.09/
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/tools/synopsys/vcs/W-2024.09/linux64
+TEST_MAX_CF=/tools/synopsys/cf/S-2021.09-SP2/
+TESTMAX_HOME=/tools/synopsys/testmax/W-2024.09-SP2/
+SYN_HOME=/tools/synopsys/syn/W-2024.09/
+SYNOPSYS_TMAX=/tools/synopsys/txs/W-2024.09/
+STAR_RC=/tools/synopsys/starrc/V-2023.12/
+SSMART_HOME=/tools/synopsys/siliconsmart/T-2022.03-SP4/
+SSH_AUTH_SOCK=/tmp/ssh-XXXXXXo4PF6L/agent.1330874
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SSH_AGENT_PID=1330884
+SPYGLASS_HOME=/tools/synopsys/spyglass/W-2024.09-SP1/SPYGLASS_HOME/
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPS_VCS_VHDL_WRAPPER_KDB=1
+SNPS_VCS_PYTHON3=/tools/synopsys/vcs/W-2024.09//linux64/bin/Python3/bin/python3
+SNPS_VCS_CLANG_PATH=/tools/synopsys/vcs/W-2024.09//linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SESSION_MANAGER=local/unix:@/tmp/.ICE-unix/1330803,unix/unix:/tmp/.ICE-unix/1330803
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+PRIME_WAVE=/tools/synopsys/custom_compiler/primewave/S-2021.09/
+PRIME_TIM=/tools/synopsys/prime/W-2024.09/
+OVA_UUM=0
+OSTYPE=linux
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_HOME=/tools/synopsys/lc/T-2022.03-SP3/
+LC_ALL=C
+ICV_WORKBENCH=/tools/synopsys/icv_workbench/W-2024.09/
+ICV_HOME=/tools/synopsys/icvalidator/V-2023.12-SP2/
+ICC2=/tools/synopsys/icc2/W-2024.09/
+HSPICE=/tools/synopsys/hspice/S-2021.09-SP1/hspice/
+HOSTTYPE=x86_64-linux
+HISTCONTROL=ignoredups
+GROUP=inq05
+FUSION_COM=/tools/synopsys/fusioncompiler/W-2024.09/
+FORM_ELIT=/tools/synopsys/fm/W-2024.09/
+DESKTOP_SESSION=xfce
+DEBUGINFOD_URLS=https://debuginfod.centos.org/ 
+DEBUGINFOD_IMA_CERT_PATH=/etc/keys/ima:
+DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-aiX6XQtzj3,guid=a8e5431ea05bab82f3d6a56e67f614ab
+CUST_COM=/tools/synopsys/customcompiler_1/U-2023.03-SP2/
+COLORTERM=truecolor
+BASH_FUNC_which%%=() {  ( alias;_ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@_}
+0
+0
+3
+1754545461 count_12bits.sv
+1723953532 /tools/synopsys/verdi/W-2024.09//share/PLI/VCS/LINUX64/verdi.tab
+1725332768 /tools/synopsys/vcs/W-2024.09/linux64/lib/vcsdp_lite.tab
+4
+1725336088 /tools/synopsys/vcs/W-2024.09/linux64/lib/libvirsim.so
+1725334290 /tools/synopsys/vcs/W-2024.09/linux64/lib/liberrorinf.so
+1725334282 /tools/synopsys/vcs/W-2024.09/linux64/lib/libsnpsmalloc.so
+1725334269 /tools/synopsys/vcs/W-2024.09/linux64/lib/libvfs.so
+1754545467 simv.daidir
+-1 partitionlib
